@@ -1,4 +1,4 @@
-# Aim:
+## Aim:
 To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
 ## Algorithm:
 The manufacturer records product creation details on-chain.
@@ -66,5 +66,5 @@ Helps prevent counterfeit luxury goods.
 
 Teaches real-world supply chain use cases.
 
-# RESULT : 
+## RESULT : 
 Thus, the smart contract that tracks the supply chain of luxury goods is successfully implemented and the output is verified.
